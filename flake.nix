@@ -1,5 +1,5 @@
 {
-  description = "ogen-slog — ogen-native log/slog middleware";
+  description = "ogenslog — ogen-native log/slog middleware";
 
   nixConfig = {
     extra-substituters = [ "https://ralch.cachix.org" ];
@@ -26,7 +26,7 @@
       in
       {
         devShells.default = pkgs.mkShell {
-          name = "ogen-slog";
+          name = "ogenslog";
           packages = [
             devcontainer-env.packages.${system}.default
             pkgs.go_1_27

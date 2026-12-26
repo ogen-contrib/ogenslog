@@ -1,9 +1,9 @@
-# ogen-slog
+# ogenslog
 
-[![CI](https://github.com/ogen-contrib/ogen-slog/actions/workflows/ci.yml/badge.svg)](https://github.com/ogen-contrib/ogen-slog/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/ogen-contrib/ogen-slog?include_prereleases)](https://github.com/ogen-contrib/ogen-slog/releases)
-[![Go Reference](https://pkg.go.dev/badge/github.com/ogen-contrib/ogen-slog.svg)](https://pkg.go.dev/github.com/ogen-contrib/ogen-slog)
-[![License](https://img.shields.io/github/license/ogen-contrib/ogen-slog)](LICENSE)
+[![CI](https://github.com/ogen-contrib/ogenslog/actions/workflows/ci.yml/badge.svg)](https://github.com/ogen-contrib/ogenslog/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/ogen-contrib/ogenslog?include_prereleases)](https://github.com/ogen-contrib/ogenslog/releases)
+[![Go Reference](https://pkg.go.dev/badge/github.com/ogen-contrib/ogenslog.svg)](https://pkg.go.dev/github.com/ogen-contrib/ogenslog)
+[![License](https://img.shields.io/github/license/ogen-contrib/ogenslog)](LICENSE)
 [![Go](https://img.shields.io/badge/Go-1.27-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![ogen](https://img.shields.io/badge/ogen-v1-blue)](https://github.com/ogen-go/ogen)
 
@@ -20,7 +20,7 @@
 ## Installation
 
 ```bash
-go get github.com/ogen-contrib/ogen-slog
+go get github.com/ogen-contrib/ogenslog
 ```
 
 ## Usage
@@ -48,7 +48,7 @@ For non-`FindPath` handlers such as `WebhookServer.Handler(name)`, OpenAPI docum
 
 ### Composing `WrapHandler` with `WithFinder`
 
-When wrapping inner HTTP middlewares (such as `ogen-recover`) around an ogen `*Server`, pass `ogenslog.WithFinder(server)` to `ogenslog.WrapHandler` so `r.Context()` carries `request_id`, `GetLogger`, and `operation.{id, group, route}` inside those inner middlewares while keeping route resolution to a single `FindPath` call:
+When wrapping inner HTTP middlewares (such as `ogenrecover`) around an ogen `*Server`, pass `ogenslog.WithFinder(server)` to `ogenslog.WrapHandler` so `r.Context()` carries `request_id`, `GetLogger`, and `operation.{id, group, route}` inside those inner middlewares while keeping route resolution to a single `FindPath` call:
 
 ```go
 handler := ogenrecover.Wrap(server, ...)

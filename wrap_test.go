@@ -20,7 +20,7 @@ import (
 	. "github.com/onsi/gomega"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/ogen-contrib/ogen-slog"
+	"github.com/ogen-contrib/ogenslog"
 )
 
 type flushHijackDeadlineWriter struct {
@@ -396,7 +396,7 @@ var _ = Describe("Wrap & WrapHandler", func() {
 			Expect(ogenslog.GetRequestID(context.Background())).To(BeEmpty())
 			Expect(ogenslog.GetPanic(context.Background())).To(BeNil())
 			Expect(ogenslog.GetError(context.Background())).To(BeNil())
-			Expect(ogenslog.LoggerKey.String()).To(ContainSubstring("ogen-slog"))
+			Expect(ogenslog.LoggerKey.String()).To(ContainSubstring("ogenslog"))
 
 			// No-ops on plain context
 			ogenslog.AddAttrs(context.Background(), slog.String("k", "v"))

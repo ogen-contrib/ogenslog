@@ -11,7 +11,7 @@ import (
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 
-	"github.com/ogen-contrib/ogen-slog"
+	"github.com/ogen-contrib/ogenslog"
 )
 
 type errAfterBytesReader struct {

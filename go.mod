@@ -1,4 +1,4 @@
-module github.com/ogen-contrib/ogen-slog
+module github.com/ogen-contrib/ogenslog
 
 go 1.27.0
 
